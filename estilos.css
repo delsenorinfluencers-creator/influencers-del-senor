@@ -675,3 +675,41 @@ body{padding-bottom:100px!important}
 .jingle-64-download span{font-size:25px;line-height:1}
 @media(max-width:900px){.jingle-64-layout{grid-template-columns:1fr}.jingle-64-copy{padding:30px 26px 34px}.jingle-64-copy h2{font-size:clamp(30px,6vw,44px)}}
 @media(max-width:520px){.jingle-64-section{padding:28px 0}.jingle-64-copy{padding:26px 20px}.jingle-64-actions{flex-direction:column;align-items:stretch}.jingle-64-download{width:100%;padding:15px 18px;font-size:16px}}
+
+
+/* ==========================================================
+   MODO ADVIENTO 2026 — TEMA MORADO PARA TODO EL SITIO PÚBLICO
+   Este tema se mantendrá durante el tiempo de Adviento.
+   ========================================================== */
+:root{
+  --verde:#76539a; --verde2:#eadff4; --oliva:#68428b;
+  --amarillo:#ead6a0; --crema:#f7f1fb; --cafe:#2d1b40;
+  --muted:#6f617c; --blanco:#fff; --borde:#e4d6ee;
+  --sombra:0 14px 40px rgba(54,28,78,.12);
+}
+body{background:#f7f1fb!important;color:#2d1b40!important}
+.header{background:rgba(49,29,68,.97)!important;border-bottom:1px solid #80629b!important;color:#fff}
+.header .brand,.header .nav a,.header .nav-drop-btn{color:#fff!important}
+.header .brand small{color:#ead6a0!important}
+.nav a:hover,.nav a.active,.nav-submenu a:hover{background:#76539a!important;color:#fff!important}
+.menu{background:#76539a!important;color:#fff!important}
+.hero{background:radial-gradient(circle at 82% 18%,rgba(234,214,160,.48),transparent 27%),linear-gradient(135deg,#39234f,#68428b 62%,#9a78b5)!important;color:#fff!important}
+.hero h1,.hero h2,.hero .lead,.hero p{color:#fff!important}
+.eyebrow{background:#efe5f6!important;border-color:#d9c5e8!important;color:#68428b!important}
+.btn{background:#68428b!important;color:#fff!important;box-shadow:0 8px 20px rgba(54,28,78,.2)!important}
+.btn.alt,.btn.light{background:#fff!important;color:#68428b!important;border-color:#d9c5e8!important}
+.section,.live-section,.publicidad-section{background-color:#f7f1fb}
+.gray,.head{background:#eee4f5!important;color:#2d1b40!important}
+.card,.article,.special,.news-card,.notice,.category-tabs a{background:#fff!important;border-color:#e4d6ee!important;color:#2d1b40!important}
+.card h2,.card h3,.article h1,.article h2,.article h3,.section h2,.section h3{color:#3d2455}
+.card p,.article p,.intro,.lead{color:#6f617c}
+footer{background:#2d1b40!important;color:#fff!important}
+footer p,footer a{color:#f2eaf7!important}
+.tag,.program-number,.section-head .eyebrow{color:#76539a!important}
+input,textarea,select{border-color:#d9c5e8!important}
+a{accent-color:#68428b}
+@media(max-width:900px){
+ .nav{background:#39234f!important}
+ .nav a{color:#fff!important}
+ .nav-submenu{background:#4b3064!important}
+}
